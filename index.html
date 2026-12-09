@@ -123,7 +123,7 @@ header{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:0;right
 #cur{overflow:hidden;white-space:nowrap;max-width:150px;padding:0 8px;font-size:14.5px;color:var(--on-moss-mut);transition:max-width .5s cubic-bezier(.2,.8,.2,1),opacity .3s,padding .5s}
 #pill.open #cur{max-width:0;padding:0;opacity:0}
 nav{margin:0;overflow:hidden;max-width:0;opacity:0;transition:max-width .6s cubic-bezier(.2,.8,.2,1),opacity .35s}
-#pill.open nav{max-width:640px;opacity:1}
+#pill.open nav{max-width:780px;opacity:1}
 nav a{color:var(--on-moss-mut);padding:8px 11px;border-radius:99px;transition:background .25s,color .25s}
 nav a:hover,nav a.on{background:var(--gold);color:var(--on-gold)}
 #mt{width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.14);cursor:pointer;display:grid;place-content:center;gap:5px;flex:none}
@@ -158,14 +158,14 @@ nav a:hover,nav a.on{background:var(--gold);color:var(--on-gold)}
 .more.open li{opacity:1;transform:none;transition-delay:calc(var(--i,0)*70ms + .15s)}
 html.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 html.js .rv.in{opacity:1;transform:none}
-@media(max-width:1000px){nav{position:absolute;top:calc(100% + 8px);left:50%;translate:-50% 0;flex-direction:column;width:min(300px,calc(100vw - 24px));max-width:none;padding:8px;border-radius:22px;background:var(--moss);border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 40px -12px rgba(0,0,0,.55);visibility:hidden;transform:translateY(-10px) scale(.96);transform-origin:top center;transition:opacity .25s,transform .35s,visibility .25s}#pill.open nav{max-width:none;visibility:visible;transform:none}#pill.open #cur{max-width:150px;padding:0 8px;opacity:1}nav a{padding:12px 16px;font-size:16px}}
+@media(max-width:1100px){nav{position:absolute;top:calc(100% + 8px);left:50%;translate:-50% 0;flex-direction:column;width:min(300px,calc(100vw - 24px));max-width:none;padding:8px;border-radius:22px;background:var(--moss);border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 40px -12px rgba(0,0,0,.55);visibility:hidden;transform:translateY(-10px) scale(.96);transform-origin:top center;transition:opacity .25s,transform .35s,visibility .25s}#pill.open nav{max-width:none;visibility:visible;transform:none}#pill.open #cur{max-width:150px;padding:0 8px;opacity:1}nav a{padding:12px 16px;font-size:16px}}
 @media(max-width:900px){.frame{order:-1;width:min(260px,70vw);margin-bottom:12px}.p2{grid-template-columns:1fr;gap:36px}.p2>div:first-child{order:0}}
 @media(max-width:520px){.bn{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html.js .rv{opacity:1;transform:none}}
 @media print{html.js .rv{opacity:1;transform:none}}
 </style><script>document.documentElement.classList.add("js")</script></head><body>
 <header><div id="pill"><a class="brand" href="#home"><span class="sr">SR</span><span class="bn">Sankeerth Raj K V</span></a><span id="cur" aria-hidden="true">Home</span>
-<nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav><button id="mt" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button></div></header>
+<nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav><button id="mt" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button></div></header>
 
 <main>
 <section id="home"><div class="w hero">
@@ -201,9 +201,10 @@ html.js .rv.in{opacity:1;transform:none}
 </div></section>
 
 <section id="experience"><div class="w"><h2>Professional experience</h2><div class="exp">
-<p style="font-size:19px">No formal internship or employment is listed on my resume yet — here is how I’ve been learning through projects.</p>
+<p style="font-size:19px">Hands-on training in digital forensics, alongside the machine learning and web projects I build as a student.</p>
+<div><div class="card" style="margin-bottom:20px"><h3>Digital Forensic Trainee</h3><p style="color:var(--mut);margin-bottom:12px">Mibiz Cyber Forensics Laboratory · May 2025 – June 2025</p><ul style="margin:0;padding-left:20px;color:var(--mut)"><li>Performed digital forensic acquisition by creating forensic disk images for evidence examination.</li><li>Recovered deleted files from digital storage media through practical forensic recovery techniques.</li><li>Applied digital forensic methodologies during hands-on evidence examination and investigation training.</li></ul></div>
 <div class="card"><h3>Learning through projects</h3><p style="color:var(--mut);margin-bottom:12px">Academic project development</p><p><b>Skin Disease Detection Using Deep Learning</b> — academic project experience, not professional employment.</p>
-<ul id="exl" style="margin:12px 0 0;padding-left:20px;color:var(--mut)"></ul></div></div></div></section>
+<ul id="exl" style="margin:12px 0 0;padding-left:20px;color:var(--mut)"></ul></div></div></div></div></section>
 
 <section id="education"><div class="w"><h2>My academic journey</h2><div class="tl" id="edu"></div></div></section>
 
@@ -229,7 +230,7 @@ html.js .rv.in{opacity:1;transform:none}
 const LINKS={LinkedIn:"https://www.linkedin.com/in/sankeerth-raj-k-v-6b160b2a1",GitHub:"https://github.com/sankeerth5002",LeetCode:""},RESUME="https://drive.google.com/uc?export=download&id=1yk2kfDFA23rxg_bRLcwgHkkbHaZsfWoI";
 const $=s=>document.querySelector(s),li=a=>a.map(x=>`<li>${x}</li>`).join("");
 $("#yr").textContent=new Date().getFullYear();
-if(RESUME){const r=$("#resume");r.href=RESUME;r.hidden=false}
+if(RESUME){const r=$("#resume");r.href=RESUME;r.target="_blank";r.rel="noopener";r.hidden=false}
 for(const[k,v]of Object.entries(LINKS))if(v)$("#lk").insertAdjacentHTML("beforeend",`<a href="${v}" target="_blank" rel="noopener">${k}<span>${v.replace(/^https?:\/\//,"")}</span></a>`);
 $("#quals").innerHTML=["Curiosity & continuous learning","Analytical thinking","Problem-solving mindset","Technical exploration","Research-driven development","Teamwork & discipline"].map(q=>`<span>${q}</span>`).join("");
 const SK={"Programming languages":"Python, Java, C, C++, JavaScript","Machine learning & computer vision":"Machine Learning, Scikit-learn, TensorFlow, Keras, OpenCV","Data analysis & visualization":"NumPy, Pandas, Matplotlib, Seaborn","Web development":"HTML, CSS, React, JavaScript, Bootstrap","Databases":"MySQL, MongoDB","Tools & environment":"Git, GitHub, VS Code, Jupyter Notebook"};
@@ -259,7 +260,7 @@ $("#ntech").innerHTML=["NeRF","Camera pose estimation","Multi-view reconstructio
 document.querySelectorAll("#pdet>li,#ndet>li").forEach((l,i)=>l.style.setProperty("--i",i%6));
 document.querySelectorAll(".tg").forEach(b=>b.onclick=()=>{const m=document.getElementById(b.getAttribute("aria-controls")),o=m.classList.toggle("open");b.setAttribute("aria-expanded",o);b.firstChild.textContent=o?"Hide details":"Show details"});
 /* expanding pill nav */
-const pill=$("#pill"),mq=matchMedia("(max-width:1000px)");let hov=0,pin=0;
+const pill=$("#pill"),mq=matchMedia("(max-width:1100px)");let hov=0,pin=0;
 const sync=()=>{const o=!!(pin||hov||(!mq.matches&&scrollY<60));pill.classList.toggle("open",o);$("#mt").setAttribute("aria-expanded",o)};
 pill.addEventListener("pointerenter",e=>{if(e.pointerType=="mouse"){hov=1;sync()}});
 pill.addEventListener("pointerleave",()=>{hov=0;sync()});
